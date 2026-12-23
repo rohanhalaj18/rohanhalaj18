@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Rohan Halaj · The quiet trail</title>
+  <desc id="desc">A cel-illustrated traveler with a journal at sunset, above a deep green mountain valley. Backend engineering, agentic AI and open source.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="420" rx="18"/></clipPath>
+    <linearGradient id="sky" x1="0" x2=".56" y1="0" y2="1"><stop stop-color="#5c889a"/><stop offset=".48" stop-color="#9bb4ac"/><stop offset="1" stop-color="#f0c796"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeac0"/><stop offset="1" stop-color="#e8a77c"/></linearGradient>
+    <linearGradient id="valley" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#527b70"/><stop offset="1" stop-color="#2b514f"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#162f35"/><stop offset=".35" stop-color="#17383b" stop-opacity=".94"/><stop offset=".62" stop-color="#17383b" stop-opacity=".15"/><stop offset=".78" stop-color="#17383b" stop-opacity="0"/></linearGradient>
+    <g id="pine">
+      <path d="M0 0 L-11 25 -5 22 -17 42 -7 38 -24 60 -6 55 -8 68 7 68 6 55 23 61 8 39 16 42 4 22 11 26Z" fill="currentColor"/>
+      <path d="M0 9 V68" fill="none" stroke="#274448" stroke-width="1.3" opacity=".38"/>
+    </g>
+    <g id="grass" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M0 15Q-4 5 -15 0M0 15Q1 3 7 -10M0 15Q6 7 17 5"/></g>
+    <g id="leaf" fill="currentColor"><path d="M0 0Q-8 -11 -21 -8Q-17 3 0 0ZM0 0Q10 -13 22 -8Q13 3 0 0Z"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <!-- Broad, off-centre sun and hand-shaped dusk clouds. -->
+    <circle cx="914" cy="128" r="72" fill="#f9dfac" opacity=".25"/>
+    <circle cx="914" cy="128" r="51" fill="url(#light)"/>
+    <path fill="#e4d1b1" opacity=".55" d="M500 82q49 -19 97 1 28 -20 55 -12 29 7 41 23 45 -7 73 5-87 6-161 1-57 0-105 -18ZM1021 64q28 -10 47 1 26 -24 52 -4 48 -1 80 12v11q-88 -14 -179 -20Z"/>
+    <path fill="none" stroke="#f9dbaf" stroke-width="2" opacity=".54" d="M643 123q54 5 111 -2m205 41q51 5 118 -7m-405 20q70 -4 117 -1"/>
+    <!-- Distant ridges, jagged rather than symmetric. -->
+    <path d="M0 240 82 189 148 210 227 153 283 185 353 139 405 170 485 118 539 166 589 144 644 197 700 167 744 206 802 160 858 194 932 151 986 179 1034 121 1073 148 1121 113 1200 188V420H0Z" fill="#88a6a0"/>
+    <path d="M487 118 539 166 589 144 565 168 535 181 521 151ZM1034 121 1073 148 1121 113 1153 139 1124 131 1093 154 1067 167Z" fill="#aac1b5" opacity=".68"/>
+    <path d="M0 259Q110 244 170 213L248 170 319 220 380 194 420 234 476 211 545 256 610 208 685 248 735 222 802 270 860 214 913 237 977 194 1025 216 1080 179 1146 207 1200 188V420H0Z" fill="#69918b"/>
+    <path d="M0 300 90 247 126 256 190 222 248 259 319 239 373 276 437 248 499 264 564 294 632 260 680 273 739 253 806 301 854 267 905 273 953 230 1001 242 1084 211 1200 245V420H0Z" fill="url(#valley)"/>
+    <path d="M0 290Q159 273 264 306T522 306Q655 288 754 314T969 300Q1070 264 1200 282V325Q1050 297 977 333T741 350Q640 319 517 338T276 343Q90 322 0 344Z" fill="#b4c1a1" opacity=".15"/>
+    <!-- River catches the sky as it recedes. -->
+    <path d="M750 282Q821 297 788 306T729 324Q724 332 804 342T884 369Q879 392 710 420H817Q1007 390 930 358 886 338 820 330 759 320 810 310T775 283Z" fill="#b8bca1" opacity=".66"/>
+    <path d="M805 347q59 4 98 18m-83 23q-32 9 -77 17" stroke="#edd3a8" stroke-width="2" fill="none" opacity=".48"/>
+    <!-- Trees at distinct scales and different heights. -->
+    <g color="#3c6660" opacity=".85">
+      <use href="#pine" transform="translate(471 239) scale(.59)"/><use href="#pine" transform="translate(498 238) scale(.78)"/><use href="#pine" transform="translate(523 254) scale(.62)"/><use href="#pine" transform="translate(555 252) scale(.62)"/><use href="#pine" transform="translate(580 247) scale(.85)"/><use href="#pine" transform="translate(624 245) scale(.62)"/><use href="#pine" transform="translate(646 242) scale(.75)"/><use href="#pine" transform="translate(695 257) scale(.63)"/>
+      <use href="#pine" transform="translate(964 224) scale(.7)"/><use href="#pine" transform="translate(988 224) scale(.8)"/><use href="#pine" transform="translate(1022 230) scale(.7)"/><use href="#pine" transform="translate(1058 222) scale(.8)"/><use href="#pine" transform="translate(1082 218) scale(.95)"/>
+    </g>
+    <g color="#2a514f">
+      <use href="#pine" transform="translate(349 256) scale(1.05)"/><use href="#pine" transform="translate(382 266) scale(.9)"/><use href="#pine" transform="translate(427 271) scale(.8)"/><use href="#pine" transform="translate(467 268) scale(1.1)"/><use href="#pine" transform="translate(518 293) scale(.8)"/><use href="#pine" transform="translate(569 274) scale(1.2)"/>
+      <use href="#pine" transform="translate(1044 252) scale(1.05)"/><use href="#pine" transform="translate(1080 252) scale(1.1)"/><use href="#pine" transform="translate(1116 234) scale(1.35)"/><use href="#pine" transform="translate(1170 215) scale(1.65)"/>
+    </g>
+    <!-- Tiny cabin below the ridge. -->
+    <g transform="translate(735 275)">
+      <path d="M0 9 L20 -3 42 8V30H0Z" fill="#526457"/><path d="M-6 11 20 -8 47 10 39 13 19 0 0 13Z" fill="#344b49"/>
+      <rect x="6" y="14" width="9" height="9" fill="#e7b980"/><rect x="25" y="13" width="7" height="17" fill="#324846"/><path d="M35 0v-9h6v13" fill="#4a5a51"/>
+      <path d="M39 -11q-12 -12 2 -16 8 -5 5 -14" fill="none" stroke="#e4dcc3" stroke-width="2.5" opacity=".5"/>
+    </g>
+    <!-- Rocky lookout. -->
+    <path d="M0 367Q95 338 206 352t225 -5q96 -17 167 0t145 13q115 -5 158 -34 55 -32 113 -27 86 7 186 -19v140H0Z" fill="#264342"/>
+    <path d="M783 420 847 377 867 358 910 346 950 310 984 299 1018 299 1044 321 1098 319 1142 304 1200 290V420Z" fill="#40554a"/>
+    <path d="M783 420 847 377 867 358 910 346 950 310 984 299 1018 299 1037 314 990 314 957 335 933 359 882 373 853 397Z" fill="#76806a"/>
+    <path d="M950 335l33 12 38 -2 13 8-60 4-27 15-39 3m110-32 22-13 67-4" fill="none" stroke="#293f3c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <!-- Seated traveler, drawn in flat cel-shaded shapes. -->
+    <g transform="translate(977 293)">
+      <ellipse cx="0" cy="34" rx="54" ry="8" fill="#263d3a" opacity=".7"/>
+      <!-- legs and boots -->
+      <path d="M-16 2Q5 0 15 8l25 18-4 10-39 -12-23 4-6-14Z" fill="#303d48" stroke="#27333a" stroke-width="2"/>
+      <path d="M35 25q7 3 12 1l13 5-1 7-26 -2Z" fill="#27363c" stroke="#203334" stroke-width="1.8"/>
+      <path d="M-13 20q-7 4 -12 8l-14 4 1 6 26 -2 11 -10Z" fill="#38454a"/>
+      <!-- jacket -->
+      <path d="M-29 -63q12 -12 25 -9l14 5 8 29-4 24 3 15-36 8-17 -17 1 -25Z" fill="#c58b64" stroke="#5a5247" stroke-width="2"/>
+      <path d="M-29 -59q19 7 29 -4l6 5-1 27-8 15-21 1-5-23Z" fill="#d5a175"/>
+      <path d="M-12 -18 6 -32 10 -16 5 -4-23 4-10 -5Z" fill="#a66a50"/>
+      <!-- right arm and journal -->
+      <path d="M10 -62q6 -3 9 5l10 31 16 8-3 8-23 -5-15 -31Z" fill="#bd805d" stroke="#60493d" stroke-width="2"/>
+      <path d="M34 -19q7 -1 10 3l7 7-5 4-9 -7Z" fill="#e4ba91"/>
+      <path d="M30 -15l21 -8 17 12-23 8Z" fill="#ece0bb" stroke="#4d5551" stroke-width="1.8"/>
+      <path d="M51 -23l-6 20-15 -12" fill="#cbb78f" stroke="#6d6c5d" stroke-width="1"/>
+      <path d="M48 -14l12 5m-13 -1 7 3" stroke="#978c72" stroke-width="1" stroke-linecap="round"/>
+      <!-- collar / neck -->
+      <path d="M-15 -73 -15 -90 0 -91 2 -71-5-64Z" fill="#ddb18c"/>
+      <path d="M-21 -74q10 9 17 9 5 -4 8 -11l-14 -6Z" fill="#a46850"/>
+      <!-- head: wind-swept hair, subtle side profile -->
+      <path d="M-23 -112q10 -13 28 -6 10 5 11 17l-2 11 4 8-9 2-3 8-17 1-11 -10-9 -17Z" fill="#dbb38f" stroke="#665345" stroke-width="1.9"/>
+      <path d="M-31 -100q-3 -19 11 -28 18 -13 34 2l8 15-9 -2 2 10-7 -4 -3 17 -7 -11 -5 18-9 -4 -5 10 -7 -12Z" fill="#313c3f" stroke="#28393a" stroke-width="1.7"/>
+      <path d="M-28 -110q8 -17 26 -15M-21 -105l9 -9m11 -5 9 6" fill="none" stroke="#57635c" stroke-width="2" stroke-linecap="round"/>
+      <path d="M14 -94h3" stroke="#6e5b4b" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- little trail pack -->
+      <path d="M-19 -60q-25 -5 -35 10l-7 35q1 12 16 12l18-3 4 -20 3 -22Z" fill="#53756b" stroke="#2c4645" stroke-width="2"/>
+      <path d="M-56 -39q15 3 28 -7l-2 18q-14 6 -29 1Z" fill="#7da08a"/>
+      <path d="M-54 -21l17 -2-2 16-14 -4Z" fill="#3e5d56"/>
+      <path d="M-26 -53q-8 20 -6 35m7 -40q5 2 10 9" stroke="#c5b38a" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+      <path d="M-53 -39 -49 -24m10 -19 -3 18" stroke="#d8c79d" stroke-width="1.8" fill="none"/>
+    </g>
+    <!-- Foreground wildflowers and irregular foliage. -->
+    <g color="#90a287"><use href="#grass" transform="translate(860 394) scale(.85)"/><use href="#grass" transform="translate(1084 353) scale(.7)"/><use href="#grass" transform="translate(1120 384) scale(1.3)"/><use href="#grass" transform="translate(925 388) scale(.6)"/><use href="#grass" transform="translate(1160 351) scale(1.4)"/></g>
+    <g stroke="#82967b" stroke-width="1.7" fill="none"><path d="M1105 416q-8 -30 -3 -40M1141 420q5 -38 19 -54M837 420q-4 -24 -15 -30"/></g>
+    <g fill="#e0bf8d"><circle cx="1102" cy="376" r="3"/><circle cx="1160" cy="366" r="3.4"/><circle cx="821" cy="389" r="2.6"/></g>
+    <path d="M1200 2Q1166 36 1177 119l4 110-8 124-22 67h49Z" fill="#233c3c"/>
+    <path d="M1194 80q-52 -26 -89 -58m81 96q-62 -7 -120 -29m127 65q-25 -12 -38 -40" stroke="#263e3d" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <g fill="#284b46"><path d="M1200 0H1048q-14 16 15 26-10 12 19 19-5 19 24 15 5 18 36 10 17 8 30 -4 29 8 28 -11Z"/><path d="M1200 50q-32 -5 -39 16-20 -4-32 12-21 -5 -33 9-14 17 15 22 5 20 27 14 24 13 45 -4l17 6Z"/></g>
+    <g color="#5f8874" opacity=".72"><use href="#leaf" transform="translate(1081 32) rotate(15) scale(.85)"/><use href="#leaf" transform="translate(1130 51) rotate(30) scale(.78)"/><use href="#leaf" transform="translate(1167 79) rotate(-15) scale(.72)"/><use href="#leaf" transform="translate(1110 101) rotate(-18) scale(.65)"/></g>
+    <g fill="none" stroke="#405d56" stroke-width="2.1" stroke-linecap="round"><path d="M819 99q5 -5 10 2 5 -7 10 -3M861 71q4 -4 9 2 5 -6 9 -3M795 125q3 -4 8 1 4 -4 7 -2"/></g>
+    <!-- Dark, readable typographic space across the left. -->
+    <rect width="1200" height="420" fill="url(#shade)"/>
+    <rect x="24" y="24" width="1152" height="372" rx="11" fill="none" stroke="#d9ddba" stroke-opacity=".32"/>
+    <g fill="#e5e7cc" font-family="Verdana, Arial, sans-serif">
+      <path d="M70 75h29" stroke="#e0b18c" stroke-width="2"/>
+      <text x="111" y="82" font-size="12.5" letter-spacing="4">FIELD NOTES  /  01</text>
+      <text x="70" y="154" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="normal" letter-spacing="-2" fill="#f3ead3">Rohan Halaj</text>
+      <text x="74" y="196" font-size="15" letter-spacing="2.3" fill="#c0d7c5">BACKEND  ·  AGENTIC AI  ·  OPEN SOURCE</text>
+      <path d="M75 225h62" stroke="#a7c2a6" stroke-width="1.4"/>
+      <text x="75" y="265" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#e9dfc6">Always something new to learn.</text>
+      <text x="75" y="361" font-size="12" letter-spacing="2.3" fill="#a1c1b1">KARNATAKA, INDIA  /  @ROHANHALAJ18</text>
+    </g>
+  </g>
+</svg>
