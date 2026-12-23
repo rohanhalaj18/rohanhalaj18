@@ -1,82 +1,98 @@
+<!-- Profile README • rohanhalaj18 -->
 <p align="center">
-  <img src="./assets/profile-hero.svg" alt="Rohan Halaj - full-stack developer building AI apps, RAG workflows, realtime systems, and hackathon projects" />
+  <img src="./assets/quiet-trail.svg" width="100%" alt="Rohan Halaj — Backend, agentic AI and open source. An illustrated sunset over a forest valley, with a traveler looking toward the mountains." />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rohan-halaj"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:rohanhalaj@gmail.com"><strong>Email</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/rohanhalaj18"><strong>GitHub</strong></a>
+  <a href="https://linkedin.com/in/rohan-halaj">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:rohanhalaj@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/rohanhalaj18?tab=repositories">Repositories</a>
 </p>
+
+## Hey, I'm Rohan.
+
+I'm a third-year CSE student from Karnataka, India. I enjoy building backend systems and experimenting with AI agents that can do more than just answer questions.
+
+Lately, I've been reading about context engineering, agent memory, tool calling and evaluation. I want to understand how these systems work underneath, then build useful software with what I learn. I'm also sharpening my system design and deployment skills, and I enjoy working across the stack.
+
+Away from the terminal, I enjoy anime and nature. Give me a quiet trail, a good story and something interesting to learn.
+
+### The work I'm drawn to
+
+| Agentic AI | Backend engineering | Open source |
+| :--- | :--- | :--- |
+| Tool-using agents, context engineering, RAG, memory and evaluations. | APIs, databases, reliable workflows, real-time systems and deployment. | Reading other people's code, fixing real problems and learning through reviews. |
+
+## A small open-source milestone
+
+**[Isle — PR #160](https://github.com/zickrian/isle/pull/160)** · Merged and released in [v1.9.1](https://github.com/zickrian/isle/releases/tag/v1.9.1)
+
+I contributed a fix for the Blur My Shell popup stutter in the GNOME extension. The maintainer's benchmark, with ten opening and closing cycles, reported **452 → 3 missed frames**. This was a rewarding introduction to contributing upstream.
+
+I also worked on [TrailMesh's reliability fixes (PR #25)](https://github.com/AshishBevinakatti/Trail-Mesh/pull/25), improving delivery states and preserving local data when the app encounters storage errors.
+
+## Projects from my workbench
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**EchoLedger**](https://github.com/rohanhalaj18/EchoLedger) | Evidence-grounded AI for multilingual oral histories, with source quotes and audio references. | TypeScript, Express, Gemini, IndexedDB |
+| [**AI Healthcare Claims Intelligence**](https://github.com/rohanhalaj18/AI_Healthcare_Claims_Intelligence_Platform) | Team-built multi-agent claims assessment prototype with explainable outputs and human review. | Python, FastAPI, LangGraph, MongoDB |
+| [**DocuChat AI**](https://github.com/rohanhalaj18/DocuChat-AI) | Local RAG for PDF question answering and contextual follow-ups. | Python, Flask, LangChain, FAISS, Ollama |
+| **Uno Drive** | Private file server on Arduino UNO Q, with HTTPS, account-based sharing and previews. | FastAPI, React, Linux |
+| [**TrailMesh**](https://github.com/AshishBevinakatti/Trail-Mesh) | Team-built offline Android messaging using Bluetooth relays, retries and delivery acknowledgements. | Kotlin, BLE, Room |
+| [**Flownix**](https://github.com/rohanhalaj18/Flownix) | Text-to-SVG diagrams using a custom tokenizer, parser and graph layout engine. | JavaScript, Express, MongoDB |
+| [**QuizVerse AI**](https://github.com/rohanhalaj18/QuizVerse-AI) | AI-generated quizzes and real-time multiplayer rooms; Best Project award in Web Technology. | Node.js, MySQL, Socket.IO, Gemini |
+| [**Level Up**](https://github.com/rohanhalaj18/Level_up) | Team-built mock interviews, feedback and recruiter dashboards. | Node.js, Express, MongoDB, Gemini |
+
+<details>
+<summary>Earlier ideas and experiments</summary>
+
+| Project | Focus | Stack / direction |
+| :--- | :--- | :--- |
+| NoteConnect | Peer-to-peer notes platform (in progress) | Full stack, auth, database |
+| [Real-Time Chat App](https://github.com/rohanhalaj18/Chat-Application) | Live messaging and protected sessions | WebSockets, JWT, Node.js |
+| AI RAG System | Retrieval-augmented assistant; continuing the idea in DocuChat AI | LangChain, vector search |
+| [Task Manager](https://github.com/rohanhalaj18/task-manager) | Multi-user productivity dashboard | React, API, database |
+
+</details>
+
+## Tools I work with
+
+**Daily tools**  
+Python · JavaScript · TypeScript · Java · C/C++ · SQL · Git · Linux
+
+**Backend and data**  
+FastAPI · Flask · Node.js · Express · MongoDB · MySQL · PostgreSQL · Socket.IO · Docker · AWS
+
+**AI**  
+LangGraph · LangChain · Gemini · FAISS · Ollama · RAG
+
+**Frontend**  
+React · Next.js
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%BF-planting%20code%20and%20growing%20ideas-2D6A4F?style=for-the-badge&logoColor=white" alt="Planting code and growing ideas" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,nodejs,express,fastapi,flask,mongodb,mysql,postgres,react,nextjs,docker,aws,linux,git,github&amp;perline=10&amp;theme=dark" alt="Development tools and technologies" />
 </p>
 
----
+## Hackathon memories
 
-## Hello, I'm Rohan 🌱
+Most of these were built with friends, under deadlines that made us learn much faster than usual. The teams matter as much as the medals.
 
-I build full-stack applications the way a forest grows — strong roots, steady layers, room to breathe.
+| Result | Event | Date | Teammates |
+| :--- | :--- | :--- | :--- |
+| 🏆 **Most Innovative Solution** | [Hacktoberfest Hack Day, GDG on Campus VTU / MLH](https://www.mlh.com/events/hacktoberfest-hack-day-belagavi-x-gdgoc-vtu/submissions/01a17cbc-2cff-dee9-c57a-6d9a84927b69), Belagavi | 27 Oct 2026 | Individual · EchoLedger |
+| 🥇 **1st** | TechSprint, GDG VTU, Belagavi | 31 Jan 2026 | Rohan (lead), Ashish, Nayana, Adil |
+| 🥇 **1st** | HackAura, VSM College, Nipani | 11–14 Mar 2026 | Rohan (lead), Ashish, Nayana, Adil |
+| 🥈 **2nd** | Mini Hackathon, KLE Tech University | 11–12 Apr 2026 | Rohan, Ashish, Nayana, Adil |
+| 🥈 **2nd** | Nexora, Jain College, Belagavi | 11 Oct 2025 | Rohan (lead), Ashish, Adil, Saish |
+| 🥈 **2nd** | YUGMA TechFest 2.0, JNNCE, Shivamogga | 24–25 Jul 2026 | Rohan, Ashish, Adil, Nayana |
+| 🥈 **2nd** | Mindcraft 2K26, CSI DYPCET, Kolhapur | 3–4 Oct 2026 | Rohan (lead), Ashish, Adil, Nayana |
+| 🥉 **3rd** | IEEE Hack Genesis, KLE Tech University | 7–8 Aug 2026 | Rohan (lead), Ashish, Adil, Nayana |
 
-> Building software that feels simple, useful, and finished.
+**Best Project** · QuizVerse AI, Web Technology course at KLE Tech (June 2026).
 
-- Currently exploring AI-powered apps, RAG workflows, and real-time web systems.
-- Comfortable moving across frontend, backend, databases, and deployment.
-- Hackathon winner with experience shipping under pressure with focused teams.
-- Based in India, building projects that are useful, fast, and polished.
-
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" width="150" alt="Forest trees swaying in the wind" />
-  <img src="https://media.giphy.com/media/3o7TKMt1VVNkHV2PaE/giphy.gif" width="150" alt="Leaves falling gently" />
-  <img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="150" alt="Calm nature scene" />
-</p>
-
----
-
-## Current Focus
-
-- 🌿 Growing production-ready full-stack projects.
-- 🍄 Learning deeper AI and RAG application patterns.
-- 🏔️ Improving system design, deployment, and product polish.
-
----
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,react,nextjs,nodejs,express,mongodb,postgres,docker,aws,linux,git&perline=8&theme=dark" alt="Tech stack icons" />
-</p>
-
----
-
-## Featured Projects
-
-| Project | Focus | Stack | Status | Links |
-| --- | --- | --- | --- | --- |
-| **NoteConnect** | Peer-to-peer notes platform | Full stack, auth, database | 🌱 Growing | Coming soon |
-| **Real-Time Chat App** | Live messaging with protected sessions | WebSockets, JWT, Node.js | 🌱 Growing | Coming soon |
-| **AI RAG System** | Retrieval-augmented AI assistant | LangChain, vector database | 🔎 Exploring | Coming soon |
-| **Task Manager** | Multi-user productivity dashboard | React, API, database | 🌱 Growing | Coming soon |
-
----
-
-## Hackathon Trail
-
-| Result | Event | Date | Location | Team |
-| --- | --- | --- | --- | --- |
-| 🥇 **1st Place** | TechSprint | 31 Jan 2026 | VTU, Belagavi | Rohan(Lead), Ashish, Nayana, Adil |
-| 🥇 **1st Place** | HackAura 2026 | 11-14 Mar 2026 | VSM College, Nipani | Rohan(Lead), Ashish, Nayana, Adil |
-| 🥈 **2nd Place** | Mini Hackathon | 11-12 Apr 2026 | KLE Tech University | Rohan, Ashish, Nayana, Adil |
-| 🥈 **2nd Place** | Nexora | 11 Oct 2025 | Jain College, Belagavi | Rohan(Lead), Ashish, Adil, Saish |
-| 🥈 **2nd Place** | YUGMA TechFest 2.0 | 24-25 July 2026 | Jawaharlal Nehru New College of Engineering (JNNC) | Rohan, Ashish, Adil, Nayana |
-| 🥈 **2nd Place** | Minecraft 2K26 | 3-4 Oct 2026 | CSI Student Chapter, D. Y. Patil College of Engineering & Technology, Kolhapur | Rohan(Lead), Ashish, Adil, Nayana |
-| 🥉 **3rd Place** | Hack Genesis | 7-8 Aug 2026 | KLE Tech University | Rohan(Lead), Ashish, Adil, Nayana |
-
----
-
-## Badges
+<details>
+<summary>Badges and GitHub activity</summary>
 
 <p align="center">
   <a href="https://devsprint-lime.vercel.app/verify/participant-03">
@@ -84,49 +100,30 @@ I build full-stack applications the way a forest grows — strong roots, steady 
   </a>
 </p>
 
----
-
-## Growth Rings
-
 <p align="center">
-  <a href="https://github.com/rohanhalaj18">
-    <img src="https://github-readme-stats.vercel.app/api?username=rohanhalaj18&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&title_color=95D5B2&icon_color=74C69D&text_color=D8F3DC&bg_color=081C15" height="185" alt="Rohan's GitHub stats" />
-  </a>
-  <a href="https://github.com/rohanhalaj18">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanhalaj18&layout=compact&theme=dark&hide_border=true&title_color=95D5B2&text_color=D8F3DC&bg_color=081C15" height="185" alt="Top languages" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=rohanhalaj18&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;title_color=DCE5B4&amp;icon_color=91BDA9&amp;text_color=DAE5D8&amp;bg_color=172E30" width="48%" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanhalaj18&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=DCE5B4&amp;text_color=DAE5D8&amp;bg_color=172E30" width="45%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/rohanhalaj18">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohanhalaj18&theme=dark&hide_border=true&stroke=1B4332&ring=95D5B2&fire=74C69D&currStreakLabel=95D5B2&background=081C15&sideLabels=D8F3DC&dates=95D5B2" height="180" alt="GitHub streak" />
-  </a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohanhalaj18&amp;theme=dark&amp;hide_border=true&amp;stroke=355A56&amp;ring=91BDA9&amp;fire=E0AC79&amp;currStreakLabel=DCE5B4&amp;background=172E30&amp;sideLabels=DAE5D8" width="70%" alt="Contribution streak" />
 </p>
-
----
-
-## Contribution Trail
 
 <p align="center">
   <a href="https://github.com/rohanhalaj18/rohanhalaj18/actions">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg">
-      <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
+      <img alt="Contribution activity animation" src="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
     </picture>
   </a>
 </p>
 
+</details>
+
 ---
 
-<p align="center">
-  <img src="./assets/image.png" width="680" alt="Portfolio visual banner" />
-</p>
+I'm open to backend and agentic AI internships, and I enjoy discussing open-source ideas.
 
-<p align="center">
-  <sub>Rooted in curiosity. Growing every day. 🌲</sub>
-</p>
+If you're working on something useful or have a problem worth solving, [let's talk](https://linkedin.com/in/rohan-halaj).
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:081C15,50:1B4332,100:74C69D" alt="Footer wave" />
-</p>
