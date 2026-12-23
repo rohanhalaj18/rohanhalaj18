@@ -1,53 +1,88 @@
-<!-- Profile README • rohanhalaj18 -->
+<!-- Adventure Log • Rohan Halaj -->
 <p align="center">
-  <img src="./assets/quiet-trail.svg" width="100%" alt="Rohan Halaj — Backend, agentic AI and open source. An illustrated sunset over a forest valley, with a traveler looking toward the mountains." />
+  <img src="./assets/adventure/adventure-hero.gif" width="100%" alt="Rohan Halaj: backend, agentic AI and open source. Animated anime fan-art of Naruto and Luffy overlooking a forest valley at sunrise." />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rohan-halaj">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:rohanhalaj@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/rohanhalaj18?tab=repositories">Repositories</a>
+  <a href="https://linkedin.com/in/rohan-halaj"><img src="https://img.shields.io/badge/LinkedIn-1d514d?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rohanhalaj@gmail.com"><img src="https://img.shields.io/badge/Email-bd8a52?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/rohanhalaj18?tab=repositories"><img src="https://img.shields.io/badge/Repositories-273d42?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
 </p>
 
-## Hey, I'm Rohan.
+### Hey, I'm Rohan.
 
-I'm a third-year CSE student from Karnataka, India. I enjoy building backend systems and experimenting with AI agents that can do more than just answer questions.
+Third-year CSE student from Karnataka. I spend most of my time building backend systems, experimenting with AI agents and reading other people's code. I'm a Naruto and One Piece fan, and I love being out in nature. There's always a new trail to explore.
 
-Lately, I've been reading about context engineering, agent memory, tool calling and evaluation. I want to understand how these systems work underneath, then build useful software with what I learn. I'm also sharpening my system design and deployment skills, and I enjoy working across the stack.
+---
 
-Away from the terminal, I enjoy anime and nature. Give me a quiet trail, a good story and something interesting to learn.
+## 01 / My training arc
 
-### The work I'm drawn to
+<p align="center">
+  <img src="./assets/adventure/agent-lab.gif" width="48%" alt="Animated isometric AI agent graph: planning, tool use, evaluation, context engineering and memory." />
+  <img src="./assets/adventure/backend-forge.gif" width="48%" alt="Animated isometric backend servers: APIs, queues, databases, reliable systems and deployment." />
+</p>
+<p align="center">
+  <img src="./assets/adventure/open-source-crew.gif" width="48%" alt="Animated compass and Git branch: open-source contribution, review and collaboration." />
+</p>
 
-| Agentic AI | Backend engineering | Open source |
-| :--- | :--- | :--- |
-| Tool-using agents, context engineering, RAG, memory and evaluations. | APIs, databases, reliable workflows, real-time systems and deployment. | Reading other people's code, fixing real problems and learning through reviews. |
+- **Reading now:** context engineering, how agents manage sessions and memory, tool calling, RAG, and agent evaluation.
+- **Building towards:** reliable API-driven agentic systems, deeper backend architecture and real-time applications.
+- **Learning in public:** fixing bugs, contributing upstream, and learning from reviews.
 
-## A small open-source milestone
+## 02 / The open-source crew
 
-**[Isle — PR #160](https://github.com/zickrian/isle/pull/160)** · Merged and released in [v1.9.1](https://github.com/zickrian/isle/releases/tag/v1.9.1)
+<p align="center">
+  <a href="https://github.com/zickrian/isle/pull/160"><img src="./assets/adventure/isle-milestone.gif" width="94%" alt="Isle PR 160, shipped in v1.9.1. Maintainer benchmark: 452 to 3 missed frames in ten open/close cycles with Blur My Shell Popups enabled." /></a>
+</p>
 
-I contributed a fix for the Blur My Shell popup stutter in the GNOME extension. The maintainer's benchmark, with ten opening and closing cycles, reported **452 → 3 missed frames**. This was a rewarding introduction to contributing upstream.
+**[Isle · PR #160](https://github.com/zickrian/isle/pull/160)** — My upstream fix for GNOME Shell popup stutter was merged and shipped in [v1.9.1](https://github.com/zickrian/isle/releases/tag/v1.9.1). The maintainer measured 452 → 3 missed frames across ten open/close cycles with Blur My Shell's popup blur enabled.
 
-I also worked on [TrailMesh's reliability fixes (PR #25)](https://github.com/AshishBevinakatti/Trail-Mesh/pull/25), improving delivery states and preserving local data when the app encounters storage errors.
+**[TrailMesh · PR #25](https://github.com/AshishBevinakatti/Trail-Mesh/pull/25)** — Reliability fixes for delivery states, retry behavior and preserving local data when storage errors occur.
 
-## Projects from my workbench
+## 03 / Projects on my map
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [**EchoLedger**](https://github.com/rohanhalaj18/EchoLedger) | Evidence-grounded AI for multilingual oral histories, with source quotes and audio references. | TypeScript, Express, Gemini, IndexedDB |
-| [**AI Healthcare Claims Intelligence**](https://github.com/rohanhalaj18/AI_Healthcare_Claims_Intelligence_Platform) | Team-built multi-agent claims assessment prototype with explainable outputs and human review. | Python, FastAPI, LangGraph, MongoDB |
-| [**DocuChat AI**](https://github.com/rohanhalaj18/DocuChat-AI) | Local RAG for PDF question answering and contextual follow-ups. | Python, Flask, LangChain, FAISS, Ollama |
-| **Uno Drive** | Private file server on Arduino UNO Q, with HTTPS, account-based sharing and previews. | FastAPI, React, Linux |
-| [**TrailMesh**](https://github.com/AshishBevinakatti/Trail-Mesh) | Team-built offline Android messaging using Bluetooth relays, retries and delivery acknowledgements. | Kotlin, BLE, Room |
-| [**Flownix**](https://github.com/rohanhalaj18/Flownix) | Text-to-SVG diagrams using a custom tokenizer, parser and graph layout engine. | JavaScript, Express, MongoDB |
-| [**QuizVerse AI**](https://github.com/rohanhalaj18/QuizVerse-AI) | AI-generated quizzes and real-time multiplayer rooms; Best Project award in Web Technology. | Node.js, MySQL, Socket.IO, Gemini |
-| [**Level Up**](https://github.com/rohanhalaj18/Level_up) | Team-built mock interviews, feedback and recruiter dashboards. | Node.js, Express, MongoDB, Gemini |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rohanhalaj18/EchoLedger"><img src="./assets/adventure/card-echo.gif" width="100%" alt="EchoLedger animated evidence document card" /></a><br>
+      <strong><a href="https://github.com/rohanhalaj18/EchoLedger">EchoLedger</a></strong><br>
+      Source-grounded AI for multilingual oral histories, with exact supporting quotes and audio references.<br>
+      <sub>TypeScript · Express · Gemini · IndexedDB</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rohanhalaj18/AI_Healthcare_Claims_Intelligence_Platform"><img src="./assets/adventure/card-claims.gif" width="100%" alt="Claims Intelligence animated multi-agent graph" /></a><br>
+      <strong><a href="https://github.com/rohanhalaj18/AI_Healthcare_Claims_Intelligence_Platform">AI Healthcare Claims Intelligence</a></strong><br>
+      Team-built claims assessment prototype with parallel agents, explainable outputs and human review.<br>
+      <sub>Python · FastAPI · LangGraph · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshishBevinakatti/Trail-Mesh"><img src="./assets/adventure/card-mesh.gif" width="100%" alt="TrailMesh animated signal relaying between nodes" /></a><br>
+      <strong><a href="https://github.com/AshishBevinakatti/Trail-Mesh">TrailMesh</a></strong><br>
+      Team-built offline Android messaging using Bluetooth relays, retries and delivery acknowledgements.<br>
+      <sub>Kotlin · BLE · Room</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/adventure/card-uno.gif" width="100%" alt="Uno Drive animated isometric embedded file server" /><br>
+      <strong>Uno Drive</strong><br>
+      Private Arduino UNO Q file server with HTTPS, account-based sharing and previews.<br>
+      <sub>FastAPI · React · Linux</sub>
+    </td>
+  </tr>
+</table>
+
+| More projects | What they explore |
+| :--- | :--- |
+| [**DocuChat AI**](https://github.com/rohanhalaj18/DocuChat-AI) | Local PDF Q&A and rolling context · Python, Flask, LangChain, FAISS, Ollama |
+| [**Flownix**](https://github.com/rohanhalaj18/Flownix) | Text-to-SVG diagrams with a custom parser and graph layout engine · JavaScript, Express, MongoDB |
+| [**QuizVerse AI**](https://github.com/rohanhalaj18/QuizVerse-AI) | AI quizzes and multiplayer lobbies · Node.js, MySQL, Socket.IO, Gemini |
+| [**Level Up**](https://github.com/rohanhalaj18/Level_up) | Team-built AI mock interview platform and feedback · Node.js, Express, MongoDB, Gemini |
 
 <details>
-<summary>Earlier ideas and experiments</summary>
+<summary><strong>Earlier experiments & ideas</strong></summary>
 
-| Project | Focus | Stack / direction |
+| Project | Focus | Technology / direction |
 | :--- | :--- | :--- |
 | NoteConnect | Peer-to-peer notes platform (in progress) | Full stack, auth, database |
 | [Real-Time Chat App](https://github.com/rohanhalaj18/Chat-Application) | Live messaging and protected sessions | WebSockets, JWT, Node.js |
@@ -56,25 +91,17 @@ I also worked on [TrailMesh's reliability fixes (PR #25)](https://github.com/Ash
 
 </details>
 
-## Tools I work with
-
-**Daily tools**  
-Python · JavaScript · TypeScript · Java · C/C++ · SQL · Git · Linux
-
-**Backend and data**  
-FastAPI · Flask · Node.js · Express · MongoDB · MySQL · PostgreSQL · Socket.IO · Docker · AWS
-
-**AI**  
-LangGraph · LangChain · Gemini · FAISS · Ollama · RAG
-
-**Frontend**  
-React · Next.js
+## 04 / My inventory
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,nodejs,express,fastapi,flask,mongodb,mysql,postgres,react,nextjs,docker,aws,linux,git,github&amp;perline=10&amp;theme=dark" alt="Development tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,nodejs,express,fastapi,flask,mongodb,mysql,postgres,react,nextjs,docker,aws,linux,git,github&amp;perline=10&amp;theme=dark" alt="Python, JavaScript, TypeScript, Java, C, C++, Node.js, Express, FastAPI, Flask, MongoDB, MySQL, PostgreSQL, React, Next.js, Docker, AWS, Linux, Git, GitHub" />
 </p>
 
-## Hackathon memories
+| **AI & agents** | **Backend & data** | **Full stack & tools** |
+| :--- | :--- | :--- |
+| LangGraph, LangChain, RAG, Gemini, FAISS, Ollama | Python, FastAPI, Flask, Node.js, Express, SQL, MongoDB, PostgreSQL, MySQL, Socket.IO | JavaScript, TypeScript, Java, C/C++, React, Next.js, Docker, AWS, Git, Linux |
+
+## 05 / Hackathon memories
 
 Most of these were built with friends, under deadlines that made us learn much faster than usual. The teams matter as much as the medals.
 
@@ -91,8 +118,23 @@ Most of these were built with friends, under deadlines that made us learn much f
 
 **Best Project** · QuizVerse AI, Web Technology course at KLE Tech (June 2026).
 
+
+
+## 06 / The trail so far
+
+<p align="center">
+  <a href="https://github.com/rohanhalaj18/rohanhalaj18/actions">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
+      <img alt="Contribution activity animation" src="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
+    </picture>
+  </a>
+</p>
+
+
 <details>
-<summary>Badges and GitHub activity</summary>
+<summary>GitHub stats & badges</summary>
 
 <p align="center">
   <a href="https://devsprint-lime.vercel.app/verify/participant-03">
@@ -109,21 +151,17 @@ Most of these were built with friends, under deadlines that made us learn much f
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohanhalaj18&amp;theme=dark&amp;hide_border=true&amp;stroke=355A56&amp;ring=91BDA9&amp;fire=E0AC79&amp;currStreakLabel=DCE5B4&amp;background=172E30&amp;sideLabels=DAE5D8" width="70%" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/rohanhalaj18/rohanhalaj18/actions">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
-      <img alt="Contribution activity animation" src="https://raw.githubusercontent.com/rohanhalaj18/rohanhalaj18/output/github-contribution-grid-snake.svg" />
-    </picture>
-  </a>
-</p>
 
 </details>
 
+
 ---
 
-I'm open to backend and agentic AI internships, and I enjoy discussing open-source ideas.
+<p align="center">
+  <img src="./assets/adventure/next-quest.gif" width="90%" alt="Looping pixel-art Naruto and Luffy walking together on a mountain trail towards the next quest." />
+</p>
 
-If you're working on something useful or have a problem worth solving, [let's talk](https://linkedin.com/in/rohan-halaj).
+I'm open to backend and agentic AI internships, and I'm always up for a good open-source idea. [Let's connect.](https://linkedin.com/in/rohan-halaj)
+
+<sub>Anime fan-art theme: Naruto &amp; One Piece. Custom animated artwork made for this profile.</sub>
 
